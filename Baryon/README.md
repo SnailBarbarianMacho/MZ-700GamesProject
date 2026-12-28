@@ -31,7 +31,9 @@
   ![screenshot2](web/images/screenshots/baryon-play2.png)<br/>
 - ボス戦<br/>
   ![screenshot3](web/images/screenshots/baryon-play1.png)<br/>
-- 動画は Youtube にあります: https://www.youtube.com/watch?v=eU8QhuCyoiM
+- 動画は Youtube にあります:<br/>
+  α版 https://www.youtube.com/watch?v=eU8QhuCyoiM <br/>
+  β版 https://www.youtube.com/watch?v=oZ9uocWtkEI
 
 
 ## ゲーム概要
