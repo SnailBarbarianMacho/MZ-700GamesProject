@@ -41,23 +41,7 @@
 - シールドが無くなるとゲームオーバーです
 - 一定得点(タイトル画面に記載)毎にシールドが回復します. 但し, シールドが満タンの場合は何も起こりません<br/>
 - 途中で分岐があり、マルチエンディングになってます<br/>自分がどこにいるかは, ゲーム中表示されるセクター(SECTOR)で確認できます<br/>
-- 全てのステージをノーマル以上ノーコンティニューでクリアすると, 次へのヒントが出現します
-```mermaid
----
-config:
-  flowchart:
-    padding: 7
----
-flowchart TB
-  subgraph ステージ
-    classDef fill fill:#444400,stroke-width:3px;
-    O(スタート!):::fill ==>
-    A[A : WORCE]:::fill ==> B[B : Tiresome Ways]:::fill ==> C[C : Proton]:::fill ==> E[E : Tiresome Ways]:::fill ==> F((？)):::fill
-    B ==> D[D : Boson]:::fill ==> E
-    E ==> G((？)):::fill
-    E ==> H((？)):::fill
-  end
-```
+  ![chapter1](web/images/chapter1.png)<br/>
 - プレイ時間は、約10～15分と短めです
 - 難易度はそこそこ低めの筈?
 - MZ-1X03, AM7J ジョイスティック ポートAに対応しています(自動検出)<br/>
@@ -130,36 +114,7 @@ flowchart TB
 - 「F1」は, [F1 キー等](#操作)のことです
 - 「F2」は, [F2 キー等](#操作)のことです
 - 「A」は, [A ボタン](#操作) のことです
-```mermaid
----
-config:
-  flowchart:
-    padding: 7
----
-%%{init: {
-  'theme': 'base',
-  'themeCSS': '.cluster-label text, .cluster .nodeLabel { font-size: 20px !important; font-weight: bold; }'
-}}%%
-flowchart TB
-    classDef grayFill fill:#303030,stroke-width:3px;
-    classDef redFill fill:#660000,stroke-width:3px;
-    classDef blueFill fill:#000066,stroke-width:3px;
-    subgraph アトラクト モード
-      Z(起動):::grayFill ==> A[NWKロゴ]:::redFill ==> B[タイトル]:::redFill ==> C[キー説明]:::redFill ==> D[アイテム説明]:::redFill ==> E[ゲーム画面説明]:::redFill ==> F[プレイデモ]:::redFill ==> B
-    end
-    F ==4周に1回==> A
-    A --F1,A--> B
-    C --F1,A--> B
-    D --F1,A--> B
-    E --F1,A--> B
-    F --F1,A--> B
-    subgraph ゲーム モード
-      B ==F1,A==> G[メニュー]:::blueFill ==F1,A==> H[ゲーム]:::blueFill ==死亡・エンディング==> I[GAME OVER]:::blueFill ==> A
-      H ==F1==> J[ポーズ]:::blueFill ==F2==> I
-      J ==F1,A==> H
-      G --F2--> A
-    end
-```
+  ![screen-transition](web/images/screen-transition.jpg)
 
 ## 操作
 
@@ -184,7 +139,7 @@ flowchart TB
   | ${\color{#00ffff}\textsf{S}}$ | シールド回復                                |
   | ${\color{#A040ff}\textsf{W}}$ | 武器の強化 (貯め打ちができるようになります) |
   | ${\color{#ff00ff}\textsf{C}}$ | クラッシュ + 1                              |
-  | ${\color{#ffff80}\textsf{A}}$ | 敵全滅                                      |
+  | ${\color{#808000}\textsf{A}}$ | 敵全滅                                      |
 
 
 ## メニュー
